@@ -6,7 +6,7 @@ const PORT = process.env.PORT;
 
 app.use(express.json());
 
-// Adding customer middleware to log client request
+// Adding custom middleware to log client request
 app.use((req, res, next) => {
   console.log(
     `Client request log: Method - ${req.method}, URL - ${req.url}, Date - ${new Date()}`,
